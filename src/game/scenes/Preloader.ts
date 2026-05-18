@@ -14,6 +14,17 @@ export class Preloader extends Scene
         super('Preloader');
     }
 
+    preload ()
+    {
+        this.load.setPath('assets');
+        this.load.image('btn_close', 'btn_close.png');
+        this.load.image('title_pp', 'title_pp.png');
+        this.load.image('title_tc', 'title_tc.png');
+        this.load.image('title_Rule', 'title_Rule.png');
+        this.load.image('popup_bg', 'popup_bg.png');
+        this.load.image('popup_content', 'popup_content.png');
+    }
+
     init ()
     {
         this.add.image(1280/2, 720/2, 'bg');
