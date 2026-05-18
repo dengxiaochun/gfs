@@ -1,7 +1,12 @@
 {
   "permissions": {
     "allow": [
-      "Bash(ipconfig)"
+      "Bash(ipconfig)",
+      "Bash(sed -i 's|this.btn_spin = this.add.image\\(1280 / 2 - 140,0,\"btn_spin\"\\)|this.btn_spin = this.add.image\\(1280 / 2 - 140,0,\"btn_spin\"\\)\\\\n        this.btn_spin.setInteractive\\({ useHandCursor: true }\\);\\\\n        this.btn_spin.on\\('\\\\''pointerdown'\\\\'', \\(\\) => this.onClickSpin\\(\\)\\);|' src/game/scenes/Game.ts)",
+      "Bash(sed -i 's|this.btn_stop = this.add.image\\(1280 / 2 - 140,0,\"btn_stop\"\\)|this.btn_stop = this.add.image\\(1280 / 2 - 140,0,\"btn_stop\"\\)\\\\n        this.btn_stop.setInteractive\\({ useHandCursor: true }\\);\\\\n        this.btn_stop.on\\('\\\\''pointerdown'\\\\'', \\(\\) => this.onClickStop\\(\\)\\);|' src/game/scenes/Game.ts)",
+      "Bash(sed -i 's|let btnAdd = this.add.image\\(100,0,\"image_jia\"\\);|let btnAdd = this.add.image\\(100,0,\"image_jia\"\\);\\\\n         btnAdd.setInteractive\\({ useHandCursor: true }\\);\\\\n         btnAdd.on\\('\\\\''pointerdown'\\\\'', \\(\\) => this.onClickAdd\\(\\)\\);|' src/game/scenes/Game.ts)",
+      "Bash(sed -i 's|let btnSub = this.add.image\\(-100,0,\"image_jian\"\\);|let btnSub = this.add.image\\(-100,0,\"image_jian\"\\);\\\\n         btnSub.setInteractive\\({ useHandCursor: true }\\);\\\\n         btnSub.on\\('\\\\''pointerdown'\\\\'', \\(\\) => this.onClickSub\\(\\)\\);|' src/game/scenes/Game.ts)",
+      "Bash(git checkout *)"
     ]
   }
 }

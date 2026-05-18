@@ -23,7 +23,6 @@ export class Login extends Scene
                 ease: 'Quad.easeOut',
                 onComplete: () => {
                     console.log('btn_start clicked');
-
                     this.scene.start('Game');
                 },
             });
@@ -45,5 +44,9 @@ export class Login extends Scene
             e.preventDefault();
             new TermsConditions(this).open();
         });
+
+        if (true) {
+            this.scene.start('Game');
+        }
     }
 }
