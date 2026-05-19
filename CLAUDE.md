@@ -52,6 +52,7 @@ Two separate config files in `vite/`:
 
 ## Key Conventions
 
+- **Phaser 不是全局对象**。使用 Phaser 之前必须先导入：`import * as Phaser from 'phaser'` 或按需导入指定模块（如 `import { Scene, GameObjects } from 'phaser'`）。不要假设 Phaser 是全局可用的。
 - TypeScript strict mode is enabled with `noUnusedLocals`, `noUnusedParameters`, and `noFallthroughCasesInSwitch`.
 - Phaser scenes are class-based, extending `Phaser.Scene` with a constructor that calls `super('SceneName')`.
 - Scene names are string-based — when calling `this.scene.start('SceneName')`, the string must match the constructor's `super()` argument.
